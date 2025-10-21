@@ -1,0 +1,1 @@
+§§include(/tmp/changelog_cap_dynamics.md)
